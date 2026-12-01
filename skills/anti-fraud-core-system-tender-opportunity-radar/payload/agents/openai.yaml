@@ -1,0 +1,19 @@
+display_name: "反诈核心系统招投标商机雷达【精选】"
+display_name_en: "Anti-Fraud Core System Tender Radar (Featured)"
+short_description: "发现反诈核心系统采购商机，核验系统标的、功能模块、对接层级与数据范围及授权部署与验收条款"
+description: "查询以反诈核心系统（涉诈预警劝阻、研判处置、资金查控平台）为标的的招标公告、中标结果、采购意向与变更澄清，覆盖反诈一体化平台与研判系统、96110 预警劝阻与 AI 外呼、涉诈电话短信与网址 APP 检测、止付冻结与两卡治理、涉诈名单与规则模型库、部省市对接，以及系统许可、配套软硬件与实施运维。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分系统本体建设与升级、配套软硬件与许可订阅、实施对接与运维服务三类业务形态。公告仅写「反诈」「反诈骗」而未披露是核心业务系统还是宣传教育、呼叫话务或通用信息化采购的，标「系统标的待核验」并列候选。系统功能与模块、对接层级与数据范围、并发授权、部署方式、验收与资质一律以公告原文为准，不预设品牌型号与参数，不评价系统成效，不代为选型、报价或投标。排除反诈宣传培训与物料、教育基地、APP 推广、普通呼叫中心与短信通道、通用大数据与政务云、其他警务平台与视频监控、金融风控与反洗钱、防护产品与测评服务、机房集成总包及课题咨询。"
+default_prompt: "使用 $anti-fraud-core-system-tender-opportunity-radar 查找反诈核心系统采购商机，并依据公告核验系统标的、功能模块、对接层级与数据范围及授权部署与验收条款。"
+examples_zh:
+  - "查全国近30天反诈核心系统采购的招标公告，先看第1页。"
+  - "核验这份反诈一体化平台招标是否写明系统功能模块、对接层级与数据范围、并发授权、部署方式及验收要求。"
+  - "分析近6个月反诈核心系统公告的地区分布，区分系统本体建设与升级、配套软硬件与许可订阅、实施对接与运维服务，说明样本范围与限制。"
+examples_en:
+  - "Find anti-fraud core system tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this anti-fraud platform tender states the system modules, interconnection level and data scope, concurrency licences, deployment and acceptance."
+  - "Analyze the regional distribution of anti-fraud core system notices over the last six months, separating system build, hardware and subscriptions, and integration work, and state the sample limits."
+interface:
+  display_name: "反诈核心系统招投标商机雷达【精选】"
+  short_description: "发现反诈核心系统采购商机，核验系统标的、功能模块、对接层级与数据范围及授权部署与验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $anti-fraud-core-system-tender-opportunity-radar 查找并核验反诈核心系统采购商机。"
